@@ -1,0 +1,496 @@
+{
+  "products": {
+    "mens": [
+      {
+        "category": "Sell",
+        "name": "Men's Classic Sneaker 1",
+        "price": "PKR 5,500",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9lYB3hEdWYJtR7AgpPsyFgRigPGjILZsMCg&s"
+      },
+      {
+        "category": "Sell",
+        "name": "Men's Casual Loafers 2",
+        "price": "PKR 4,800",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Sell+2"
+      },
+      {
+        "category": "Sell",
+        "name": "Men's Formal Shoes 3",
+        "price": "PKR 6,200",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Sell+3"
+      },
+      {
+        "category": "Sell",
+        "name": "Men's Sports Trainers 4",
+        "price": "PKR 5,900",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Sell+4"
+      },
+      {
+        "category": "Sell",
+        "name": "Men's Slip-On Shoes 5",
+        "price": "PKR 4,100",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Sell+5"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Men's High-Top Sneakers 1",
+        "price": "PKR 7,200",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Sneakers+1"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Men's Low-Cut Sneakers 2",
+        "price": "PKR 6,800",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Sneakers+2"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Men's Leather Sneakers 3",
+        "price": "PKR 8,500",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Sneakers+3"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Men's Canvas Sneakers 4",
+        "price": "PKR 5,400",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Sneakers+4"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Men's Retro Style Sneakers 5",
+        "price": "PKR 7,500",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Sneakers+5"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Men's Casual Runner 1",
+        "price": "PKR 4,800",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+New+Arrivals+1"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Men's Trail Running Shoe 2",
+        "price": "PKR 6,000",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+New+Arrivals+2"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Men's Waterproof Hiker 3",
+        "price": "PKR 8,900",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+New+Arrivals+3"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Men's Summer Slip-On 4",
+        "price": "PKR 3,900",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+New+Arrivals+4"
+      },
+      {
+        "category": "Lofer",
+        "name": "Men's Brown Leather Lofer 1",
+        "price": "PKR 6,100",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Lofer+1"
+      },
+      {
+        "category": "Lofer",
+        "name": "Men's Suede Lofer 2",
+        "price": "PKR 5,800",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Lofer+2"
+      },
+      {
+        "category": "Lofer",
+        "name": "Men's Penny Lofer 3",
+        "price": "PKR 7,000",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Lofer+3"
+      },
+      {
+        "category": "Joger",
+        "name": "Men's Performance Jogger 1",
+        "price": "PKR 5,900",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Joger+1"
+      },
+      {
+        "category": "Joger",
+        "name": "Men's Everyday Jogger 2",
+        "price": "PKR 4,500",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Joger+2"
+      },
+      {
+        "category": "Joger",
+        "name": "Men's Lightweight Jogger 3",
+        "price": "PKR 6,200",
+        "image": "https://placehold.co/400x400/E53E3E/FFFFFF?text=Mens+Joger+3"
+      },
+      {
+        "category": "Formal",
+        "name": "Men's Formal Leather Shoes 1",
+        "price": "PKR 8,500",
+        "image": "https://placehold.co/400x400/A0522D/FFFFFF?text=Mens+Formal+1"
+      },
+      {
+        "category": "Formal",
+        "name": "Men's Oxford Shoes 2",
+        "price": "PKR 9,500",
+        "image": "https://placehold.co/400x400/A0522D/FFFFFF?text=Mens+Formal+2"
+      },
+      {
+        "category": "Formal",
+        "name": "Men's Brogue Shoes 3",
+        "price": "PKR 9,800",
+        "image": "https://placehold.co/400x400/A0522D/FFFFFF?text=Mens+Formal+3"
+      },
+      {
+        "category": "Running",
+        "name": "Men's Breathable Running Shoe 1",
+        "price": "PKR 6,800",
+        "image": "https://placehold.co/400x400/A9A9A9/FFFFFF?text=Mens+Running+1"
+      },
+      {
+        "category": "Running",
+        "name": "Men's Marathon Racer 2",
+        "price": "PKR 8,000",
+        "image": "https://placehold.co/400x400/A9A9A9/FFFFFF?text=Mens+Running+2"
+      },
+      {
+        "category": "Running",
+        "name": "Men's All-Terrain Running Shoe 3",
+        "price": "PKR 7,500",
+        "image": "https://placehold.co/400x400/A9A9A9/FFFFFF?text=Mens+Running+3"
+      },
+      {
+        "category": "Boots",
+        "name": "Men's Winter Boots 1",
+        "price": "PKR 9,200",
+        "image": "https://placehold.co/400x400/4B0082/FFFFFF?text=Mens+Boots+1"
+      },
+      {
+        "category": "Boots",
+        "name": "Men's Combat Boots 2",
+        "price": "PKR 10,500",
+        "image": "https://placehold.co/400x400/4B0082/FFFFFF?text=Mens+Boots+2"
+      },
+      {
+        "category": "Boots",
+        "name": "Men's Chelsea Boots 3",
+        "price": "PKR 8,800",
+        "image": "https://placehold.co/400x400/4B0082/FFFFFF?text=Mens+Boots+3"
+      },
+      {
+        "category": "Hiking",
+        "name": "Men's Hiking Boots 1",
+        "price": "PKR 7,900",
+        "image": "https://placehold.co/400x400/8B4513/FFFFFF?text=Mens+Hiking+1"
+      },
+      {
+        "category": "Hiking",
+        "name": "Men's Trail Shoes 2",
+        "price": "PKR 6,700",
+        "image": "https://placehold.co/400x400/8B4513/FFFFFF?text=Mens+Hiking+2"
+      },
+      {
+        "category": "Casual",
+        "name": "Men's Casual Slip-on 1",
+        "price": "PKR 4,500",
+        "image": "https://placehold.co/400x400/B0C4DE/FFFFFF?text=Mens+Casual+1"
+      },
+      {
+        "category": "Casual",
+        "name": "Men's Canvas Shoes 2",
+        "price": "PKR 3,800",
+        "image": "https://placehold.co/400x400/B0C4DE/FFFFFF?text=Mens+Casual+2"
+      }
+    ],
+    "womens": [
+      {
+        "category": "Sell",
+        "name": "Women's Comfort Sandal 1",
+        "price": "PKR 3,500",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Sell+1"
+      },
+      {
+        "category": "Sell",
+        "name": "Women's Everyday Flats 2",
+        "price": "PKR 2,800",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Sell+2"
+      },
+      {
+        "category": "Sell",
+        "name": "Women's Heeled Pumps 3",
+        "price": "PKR 5,500",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Sell+3"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Women's Canvas Sneaker 1",
+        "price": "PKR 4,900",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Sneakers+1"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Women's Athleisure Sneaker 2",
+        "price": "PKR 6,500",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Sneakers+2"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Women's Platform Sneaker 3",
+        "price": "PKR 5,900",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Sneakers+3"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Women's Stylish Flats 1",
+        "price": "PKR 3,200",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+New+Arrivals+1"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Women's Mesh Running Shoe 2",
+        "price": "PKR 4,700",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+New+Arrivals+2"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Women's Buckle Ankle Boots 3",
+        "price": "PKR 7,500",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+New+Arrivals+3"
+      },
+      {
+        "category": "Lofer",
+        "name": "Women's Tassel Lofer 1",
+        "price": "PKR 5,100",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Lofer+1"
+      },
+      {
+        "category": "Lofer",
+        "name": "Women's Leather Lofer 2",
+        "price": "PKR 6,000",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Lofer+2"
+      },
+      {
+        "category": "Joger",
+        "name": "Women's Lightweight Jogger 1",
+        "price": "PKR 4,600",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Joger+1"
+      },
+      {
+        "category": "Joger",
+        "name": "Women's Sporty Jogger 2",
+        "price": "PKR 5,200",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Joger+2"
+      },
+      {
+        "category": "Cendle",
+        "name": "Women's Strappy Cendal 1",
+        "price": "PKR 3,800",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Cendal+1"
+      },
+      {
+        "category": "Cendle",
+        "name": "Women's Heeled Cendal 2",
+        "price": "PKR 4,500",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Cendal+2"
+      },
+      {
+        "category": "Bridle",
+        "name": "Women's Wedding Bridle 1",
+        "price": "PKR 8,500",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Bridle+1"
+      },
+      {
+        "category": "Bridle",
+        "name": "Women's Crystal Bridle 2",
+        "price": "PKR 9,800",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Bridle+2"
+      },
+      {
+        "category": "Chaple",
+        "name": "Women's Everyday Chaple 1",
+        "price": "PKR 2,900",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Chaple+1"
+      },
+      {
+        "category": "Chaple",
+        "name": "Women's Printed Chaple 2",
+        "price": "PKR 3,200",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Chaple+2"
+      },
+      {
+        "category": "Pumps",
+        "name": "Women's Classic Pumps 1",
+        "price": "PKR 5,800",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Pumps+1"
+      },
+      {
+        "category": "Pumps",
+        "name": "Women's Peep-Toe Pumps 2",
+        "price": "PKR 6,400",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Pumps+2"
+      },
+      {
+        "category": "Walk Shoes",
+        "name": "Women's Comfortable Walk Shoes 1",
+        "price": "PKR 4,300",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Walk+Shoes+1"
+      },
+      {
+        "category": "Walk Shoes",
+        "name": "Women's Slip-Resistant Walk Shoes 2",
+        "price": "PKR 4,900",
+        "image": "https://placehold.co/400x400/3182CE/FFFFFF?text=Womens+Walk+Shoes+2"
+      },
+      {
+        "category": "Heels",
+        "name": "Women's Stiletto Heels 1",
+        "price": "PKR 6,500",
+        "image": "https://placehold.co/400x400/94639B/FFFFFF?text=Womens+Heels+1"
+      },
+      {
+        "category": "Heels",
+        "name": "Women's Block Heels 2",
+        "price": "PKR 5,800",
+        "image": "https://placehold.co/400x400/94639B/FFFFFF?text=Womens+Heels+2"
+      },
+      {
+        "category": "Flats",
+        "name": "Women's Ballet Flats 1",
+        "price": "PKR 3,000",
+        "image": "https://placehold.co/400x400/FFA07A/FFFFFF?text=Womens+Flats+1"
+      },
+      {
+        "category": "Flats",
+        "name": "Women's Pointed-Toe Flats 2",
+        "price": "PKR 3,500",
+        "image": "https://placehold.co/400x400/FFA07A/FFFFFF?text=Womens+Flats+2"
+      },
+      {
+        "category": "Wedges",
+        "name": "Women's Summer Wedges 1",
+        "price": "PKR 4,000",
+        "image": "https://placehold.co/400x400/7B68EE/FFFFFF?text=Womens+Wedges+1"
+      },
+      {
+        "category": "Wedges",
+        "name": "Women's Espadrille Wedges 2",
+        "price": "PKR 4,700",
+        "image": "https://placehold.co/400x400/7B68EE/FFFFFF?text=Womens+Wedges+2"
+      }
+    ],
+    "kids": [
+      {
+        "category": "Lighting",
+        "name": "Kids' Light-Up Sneakers 1",
+        "price": "PKR 2,800",
+        "image": "https://placehold.co/400x400/38A169/FFFFFF?text=Kids'+Lighting+1"
+      },
+      {
+        "category": "Lighting",
+        "name": "Kids' Flashing Shoes 2",
+        "price": "PKR 2,900",
+        "image": "https://placehold.co/400x400/38A169/FFFFFF?text=Kids'+Lighting+2"
+      },
+      {
+        "category": "Lighting",
+        "name": "Kids' LED Trainers 3",
+        "price": "PKR 3,100",
+        "image": "https://placehold.co/400x400/38A169/FFFFFF?text=Kids'+Lighting+3"
+      },
+      {
+        "category": "Cendle",
+        "name": "Kids' Summer Cendals 1",
+        "price": "PKR 1,900",
+        "image": "https://placehold.co/400x400/38A169/FFFFFF?text=Kids'+Cendle+1"
+      },
+      {
+        "category": "Cendle",
+        "name": "Kids' Beach Cendals 2",
+        "price": "PKR 1,800",
+        "image": "https://placehold.co/400x400/38A169/FFFFFF?text=Kids'+Cendle+2"
+      },
+      {
+        "category": "Boots",
+        "name": "Kids' Winter Boots 1",
+        "price": "PKR 3,200",
+        "image": "https://placehold.co/400x400/38A169/FFFFFF?text=Kids'+Boots+1"
+      },
+      {
+        "category": "Boots",
+        "name": "Kids' Snow Boots 2",
+        "price": "PKR 3,500",
+        "image": "https://placehold.co/400x400/38A169/FFFFFF?text=Kids'+Boots+2"
+      },
+      {
+        "category": "Pumps",
+        "name": "Kids' Party Pumps 1",
+        "price": "PKR 2,500",
+        "image": "https://placehold.co/400x400/38A169/FFFFFF?text=Kids'+Pumps+1"
+      },
+      {
+        "category": "Pumps",
+        "name": "Kids' Glitter Pumps 2",
+        "price": "PKR 2,700",
+        "image": "https://placehold.co/400x400/38A169/FFFFFF?text=Kids'+Pumps+2"
+      },
+      {
+        "category": "Joger",
+        "name": "Kids' Jogging Shoes 1",
+        "price": "PKR 2,100",
+        "image": "https://placehold.co/400x400/38A169/FFFFFF?text=Kids'+Joger+1"
+      },
+      {
+        "category": "Joger",
+        "name": "Kids' Lightweight Joger 2",
+        "price": "PKR 2,300",
+        "image": "https://placehold.co/400x400/38A169/FFFFFF?text=Kids'+Joger+2"
+      },
+      {
+        "category": "Sandals",
+        "name": "Kids' Beach Sandals 1",
+        "price": "PKR 1,500",
+        "image": "https://placehold.co/400x400/F08080/000000?text=Kids'+Sandals+1"
+      },
+      {
+        "category": "Sandals",
+        "name": "Kids' Velcro Sandals 2",
+        "price": "PKR 1,600",
+        "image": "https://placehold.co/400x400/F08080/000000?text=Kids'+Sandals+2"
+      },
+      {
+        "category": "Rain Boots",
+        "name": "Kids' Colorful Rain Boots 1",
+        "price": "PKR 2,800",
+        "image": "https://placehold.co/400x400/4682B4/FFFFFF?text=Kids'+Rain+Boots+1"
+      },
+      {
+        "category": "Rain Boots",
+        "name": "Kids' Dinosaur Rain Boots 2",
+        "price": "PKR 3,000",
+        "image": "https://placehold.co/400x400/4682B4/FFFFFF?text=Kids'+Rain+Boots+2"
+      },
+      {
+        "category": "Sport",
+        "name": "Kids' Sporty Shoes 1",
+        "price": "PKR 2,600",
+        "image": "https://placehold.co/400x400/3CB371/FFFFFF?text=Kids'+Sport+1"
+      },
+      {
+        "category": "Sport",
+        "name": "Kids' Trainers 2",
+        "price": "PKR 2,400",
+        "image": "https://placehold.co/400x400/3CB371/FFFFFF?text=Kids'+Sport+2"
+      },
+      {
+        "category": "School Shoes",
+        "name": "Kids' Formal School Shoes 1",
+        "price": "PKR 2,200",
+        "image": "https://placehold.co/400x400/8B4513/FFFFFF?text=Kids'+School+1"
+      },
+      {
+        "category": "School Shoes",
+        "name": "Kids' Slip-on School Shoes 2",
+        "price": "PKR 2,000",
+        "image": "https://placehold.co/400x400/8B4513/FFFFFF?text=Kids'+School+2"
+      }
+    ]
+  }
+}

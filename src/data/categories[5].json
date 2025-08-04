@@ -1,0 +1,509 @@
+{
+  "products": {
+    "mens": [
+      {
+        "category": "Sell",
+        "name": "Men's Classic Sliper",
+        "price": "PKR 1499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754158990/mens_slipper15_yna9xy.jpg"
+      },
+      {
+        "category": "Sell",
+        "name": "Men's Classic Sliper",
+        "price": "PKR 1499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754158995/mens_slipper13_ckuykx.jpg"
+      },
+      {
+        "category": "Sell",
+        "name": "Men's Classic Sliper",
+        "price": "PKR 1499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754158859/mens_slipper18_ftpfx7.jpg"
+      },
+      {
+        "category": "Sell",
+        "name": "Men's Classic Sliper",
+        "price": "PKR 1499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754158854/mens_slipper19_ci1duk.jpg"
+      },
+      {
+        "category": "Sell",
+        "name": "Men's Classic Sliper",
+        "price": "PKR 1499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754158827/mens_slipper9_uuqyao.jpg"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Men's High-Top Sneakers",
+        "price": "PKR 7,200",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754159600/mens_sankers1_jptmst.png"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Men's Low-Cut Sneakers",
+        "price": "PKR 6,800",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754159547/mens_sankers4_coucli.png"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Men's Leather Sneakers",
+        "price": "PKR 8,500",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754159606/mens_sankers_ihmhau.png"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Men's Canvas Sneakers",
+        "price": "PKR 5,400",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754159594/mens_sankers2_baa0in.png"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Men's Retro Style Sneakers",
+        "price": "PKR 7,500",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754159588/mens_sankers3_zuhz5r.png"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Men's Casual Runner ",
+        "price": "PKR 4,800",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754159981/mens_new_arrival2_ssgmwf.png"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Men's Trail Running Shoe",
+        "price": "PKR 6,000",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754159976/mens_new_arrival3_sw5frh.png"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Men's Waterproof Hiker",
+        "price": "PKR 8,900",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754160005/mens_new_arrival_vtbq7k.png"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Men's Summer Slip-On",
+        "price": "PKR 3,900",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754159987/mens_new_arrival1_wpandw.png"
+      },
+      {
+        "category": "Lofer",
+        "name": "Men's Brown Lofer ",
+        "price": "PKR 799",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754144669/brown_loufer_mqnc8k.png"
+      },
+      {
+        "category": "Lofer",
+        "name": "Men's Suede Lofer ",
+        "price": "PKR 1599",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754144665/black_loufer_plane_fasilabad_nxirtr.png"
+      },
+      {
+        "category": "Lofer",
+        "name": "Men's Penny Lofer",
+        "price": "PKR 699",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754144667/black_loufer_mwenvh.png"
+      },
+      {
+        "category": "Joger",
+        "name": "Men's Performance Jogger ",
+        "price": "PKR 2,099",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754144643/mens_joger4_cwqqbx.jpg"
+      },
+      {
+        "category": "Joger",
+        "name": "Men's Lightweight Jogger",
+        "price": "PKR 2,499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754144640/mens_joger1_latdtc.jpg"
+      },
+      {
+        "category": "Joger",
+        "name": "Men's Jogger",
+        "price": "PKR 2,099",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754144639/mens_joger3_cd3uvk.jpg"
+      },
+      {
+        "category": "Formal",
+        "name": "Men's Formal Leather Shoes ",
+        "price": "PKR 2,199",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754144697/mens_shoe_broen_j1xanw.png"
+      },
+      {
+        "category": "Formal",
+        "name": "Men's Oxford Shoes",
+        "price": "PKR 2,199",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754144699/mens_shoe_hfvfoa.png"
+      },
+      {
+        "category": "Formal",
+        "name": "Men's Brogue Shoes 3",
+        "price": "PKR 2,199",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754144699/mens_shoe_hfvfoa.png"
+      },
+      {
+        "category": "Running",
+        "name": "Men's Breathable Running Shoe",
+        "price": "PKR 16,800",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754160592/mens_running_dipte1.png"
+      },
+      {
+        "category": "Running",
+        "name": "Men's Marathon Racer",
+        "price": "PKR 18,999",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754160571/mens_running2_mcnxnv.png"
+      },
+      {
+        "category": "Running",
+        "name": "Men's All-Terrain Running Shoe",
+        "price": "PKR 17,500",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754160577/mens_running1_vtxazl.png"
+      },
+      {
+        "category": "Boots",
+        "name": "Men's Winter Boots ",
+        "price": "PKR 19,200",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754160783/mens_boots2_cwfhyz.png"
+      },
+      {
+        "category": "Boots",
+        "name": "Men's Combat Boots ",
+        "price": "PKR 19,500",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754160789/mens_boots1_umczar.png"
+      },
+      {
+        "category": "Boots",
+        "name": "Men's Chelsea Boots",
+        "price": "PKR 18,850",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754160826/mens_boots_adaxei.png"
+      },
+      {
+        "category": "Hiking",
+        "name": "Men's Hiking Boots",
+        "price": "PKR 17,900",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754160994/mens_Hiking1_kznbto.png"
+      },
+      {
+        "category": "Hiking",
+        "name": "Men's Trail Shoes ",
+        "price": "PKR 16,700",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161001/mens_Hiking_acbghl.png"
+      },
+      {
+        "category": "Casual",
+        "name": "Men's Casual Slip-on ",
+        "price": "PKR 1,499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754144198/mens_slipper7_mrallz.jpg"
+      },
+      {
+        "category": "Casual",
+        "name": "Men's Canvas Shoes ",
+        "price": "PKR 999",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754144191/mens_slipper1_wn2gpd.jpg"
+      }
+    ],
+    "womens": [
+      {
+        "category": "Sell",
+        "name": "Women's Comfort Sandal",
+        "price": "PKR 2,599",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161306/white-Photoroom_-_2025-08-02T155945.103_vpbdh4.jpg"
+      },
+      {
+        "category": "Sell",
+        "name": "Women's Everyday Flats",
+        "price": "PKR 1,999",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161313/white-Photoroom_-_2025-08-02T155426.735_qvaezc.jpg"
+      },
+      {
+        "category": "Sell",
+        "name": "Women's Heeled Pumps",
+        "price": "PKR 1,199",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161299/white-Photoroom_-_2025-08-02T160010.465_xtpbnr.jpg"
+      },
+      {
+    "category": "Sell",
+    "name": "Women's Sandals",
+    "price": "PKR 1,599",
+    "image": "https://shopecs.com/cdn/shop/files/DSC_2004.jpg?v=1754232727&width=533"
+},
+      {
+        "category": "Sneakers",
+        "name": "Women's Canvas Sneaker",
+        "price": "PKR 14,900",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161521/women_sankers2_t6btxj.png"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Women's Athleisure Sneaker",
+        "price": "PKR 16,500",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161528/women_sankers1_cit5yl.png"
+      },
+      {
+        "category": "Sneakers",
+        "name": "Women's Platform Sneaker",
+        "price": "PKR 15,900",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161548/women_sankers_yurcjm.png"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Women's Stylish Flats",
+        "price": "PKR 3,200",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161663/capals_1_xvbame.png"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Women's Mesh",
+        "price": "PKR 4,700",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161670/capals_3_h5ok7a.png"
+      },
+      {
+        "category": "New Arrivals",
+        "name": "Women's Buckle Ankle ",
+        "price": "PKR 7,500",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161697/capals_4_p67p6p.png"
+      },
+      {
+        "category": "Lofer",
+        "name": "Women's Tassel Lofer",
+        "price": "PKR 5,100",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161859/women_loufer1_ueujnu.png"
+      },
+      {
+        "category": "Lofer",
+        "name": "Women's Leather Lofer",
+        "price": "PKR 6,000",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161865/women_loufer_ckhg3g.png"
+      },
+      {
+        "category": "Joger",
+        "name": "Women's Lightweight Jogger ",
+        "price": "PKR 14,600",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161983/women_jogers_a6r9oq.png"
+      },
+      {
+        "category": "Joger",
+        "name": "Women's Sporty Jogger ",
+        "price": "PKR 15,200",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754161976/women_jogers1_aksest.png"
+      },
+      {
+        "category": "Cendle",
+        "name": "Women's Strappy Cendal",
+        "price": "PKR 2,099",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754146206/white-Photoroom_-_2025-08-02T154612.372_lnac9r.jpg"
+      },
+      {
+        "category": "Cendle",
+        "name": "Women's Heeled Cendal",
+        "price": "PKR 2,199",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754146201/white-Photoroom_-_2025-08-02T154634.135_phzo0k.jpg"
+      },
+      {
+        "category": "Bridle",
+        "name": "Women's Wedding Bridle",
+        "price": "PKR 1,999",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754145655/white-Photoroom_-_2025-08-02T160434.825_aob6jw.jpg"
+      },
+      {
+        "category": "Bridle",
+        "name": "Women's Crystal Bridle 2",
+        "price": "PKR 2,199",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754145651/white-Photoroom_-_2025-08-02T155148.090_ciwlkr.jpg"
+      },
+      {
+        "category": "Chaple",
+        "name": "Women's Everyday Chaple",
+        "price": "PKR 2,900",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754162234/sales_3_o1pbgp.png"
+      },
+      {
+        "category": "Chaple",
+        "name": "Women's Printed Chaple ",
+        "price": "PKR 3,200",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754162240/sales_4_eucy8e.png"
+      },
+      {
+        "category": "Pumps",
+        "name": "Women's Classic Pumps",
+        "price": "PKR 5,800",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754162306/khusa_2_j3jobf.png"
+      },
+      {
+        "category": "Pumps",
+        "name": "Women's Peep-Toe Pumps",
+        "price": "PKR 6,400",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754162318/khusa_3_q1lzkx.png"
+      },
+      {
+        "category": "Walk Shoes",
+        "name": "Women's Comfortable Walk Shoes",
+        "price": "PKR 4,300",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754162405/walk_shoe_1_wnsoco.png"
+      },
+      {
+        "category": "Walk Shoes",
+        "name": "Women's Slip-Resistant Walk Shoes",
+        "price": "PKR 4,900",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754162413/walk_shoe_ldocps.png"
+      },
+      {
+        "category": "Heels",
+        "name": "Women's Stiletto Heels",
+        "price": "PKR 1799",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754146142/white-Photoroom_-_2025-08-02T160104.847_fdms5s.jpg"
+      },
+      {
+        "category": "Heels",
+        "name": "Women's Block Heels",
+        "price": "PKR 1,499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754146137/white-Photoroom_-_2025-08-02T160133.048_ysqmq8.jpg"
+      },
+      {
+        "category": "Flats",
+        "name": "Women's Ballet Flats",
+        "price": "PKR 3,000",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754162606/capals_zs2gay.png"
+      },
+      {
+        "category": "Flats",
+        "name": "Women's Pointed-Toe Flats",
+        "price": "PKR 3,500",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754162598/capals_2_uffxit.png"
+      },
+      {
+        "category": "Wedges",
+        "name": "Women's Summer Wedges",
+        "price": "PKR 1,999",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754162707/white-Photoroom_-_2025-08-02T160603.199_s2mt7r.jpg"
+      },
+      {
+        "category": "Wedges",
+        "name": "Women's Espadrille Wedges",
+        "price": "PKR 1999",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754162715/white-Photoroom_-_2025-08-02T160453.783_dcupxc.jpg"
+      }
+    ],
+    "kids": [
+      {
+        "category": "Lighting",
+        "name": "Kids' Light-Up Sneakers",
+        "price": "PKR 1099",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754137162/white-Photoroom_57_ujm70w.jpg"
+      },
+      {
+        "category": "Lighting",
+        "name": "Kids' Flashing Shoes",
+        "price": "PKR 1099",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754137179/white-Photoroom_50_w3ya6x.jpg"
+      },
+      {
+  "category": "Lighting",
+  "name": "Kids' Light-Up Sneakers",
+  "price": "PKR 1099",
+  "image": "https://m.media-amazon.com/images/I/71o+asz5tEL._AC_SL1500_.jpg"
+}
+,
+      {
+        "category": "Lighting",
+        "name": "Kids' LED Trainers",
+        "price": "PKR 1099",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754137178/white-Photoroom_52_uao5w5.jpg"
+      },
+      {
+        "category": "Cendle",
+        "name": "Kids' Summer Cendals",
+        "price": "PKR 1299",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754137289/white-Photoroom_36_kgosit.jpg"
+      },
+      {
+        "category": "Cendle",
+        "name": "Kids' Beach Cendals",
+        "price": "PKR 2499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754136631/white-Photoroom_70_gnbrfi.jpg"
+      },
+      {
+        "category": "Boots",
+        "name": "Kids' Winter Boots",
+        "price": "PKR 999",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754136500/white-Photoroom_89_qnyegs.jpg"
+      },
+      {
+        "category": "Boots",
+        "name": "Kids' Snow Boots",
+        "price": "PKR 1299",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754137459/white-Photoroom_11_xyn8dt.jpg"
+      },
+      {
+        "category": "Pumps",
+        "name": "Kids' Party Pumps",
+        "price": "PKR 1499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754137362/white-Photoroom_15_lkb4qe.jpg"
+      },
+      {
+        "category": "Pumps",
+        "name": "Kids' Glitter Pumps",
+        "price": "PKR 1499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754136675/white-Photoroom_64_uvgkq1.jpg"
+      },
+      {
+        "category": "Joger",
+        "name": "Kids' Jogging Shoes",
+        "price": "PKR 1199",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754136701/white-Photoroom_60_upsbng.jpg"
+      },
+      {
+        "category": "Joger",
+        "name": "Kids' Lightweight Joger",
+        "price": "PKR 1299",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754137428/white-Photoroom_12_hh9gnv.jpg"
+      },
+      {
+        "category": "Sandals",
+        "name": "Kids' Beach Sandals",
+        "price": "PKR 1,999",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754137389/white-Photoroom_21_an1k1y.jpg"
+      },
+      {
+        "category": "Sandals",
+        "name": "Kids' Velcro Sandals",
+        "price": "PKR 1799",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754136664/white-Photoroom_68_tvdvu6.jpg"
+      },
+      {
+        "category": "Rain Boots",
+        "name": "Kids' Colorful Rain Boots",
+        "price": "PKR 1099",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754136528/white-Photoroom_90_iywdyb.jpg"
+      },
+      {
+        "category": "Rain Boots",
+        "name": "Kids' Dinosaur Rain Boots",
+        "price": "PKR 3,000",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754137379/white-Photoroom_14_jdhxnt.jpg"
+      },
+      {
+        "category": "Sport",
+        "name": "Kids' Sporty Shoes",
+        "price": "PKR 1499",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754137375/white-Photoroom_17_rpi69q.jpg"
+      },
+      {
+        "category": "Sport",
+        "name": "Kids' Trainers",
+        "price": "PKR 999",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754136701/white-Photoroom_59_goomzq.jpg"
+      },
+      {
+        "category": "School Shoes",
+        "name": "Kids' Formal School Shoes",
+        "price": "PKR 1999",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754138369/white_jogger_double_magic_mhm6pg.png"
+      },
+      {
+        "category": "School Shoes",
+        "name": "Kids' Slip-on School Shoes",
+        "price": "PKR 2199",
+        "image": "https://res.cloudinary.com/dvhnfetmf/image/upload/v1754143058/dpules_original_darbe_arz7oc.png"
+      }
+    ]
+  }
+}
